@@ -11,7 +11,11 @@ extend-select = [
     "UP",  # pyupgrade
 ]
 extend-safe-fixes = ["UP008"]
+extend-ignore = [
+    "RUF012",  # mutable-class-default
+]
 exclude = ["setup/*"]
+ignore = ["DTZ005"]
 
 [format]
 exclude = ["setup/*"]
